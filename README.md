@@ -161,7 +161,7 @@ Universidad Técnica de Ambato, Ecuador · 2018–2022
 **Certificate of Cloud Security Knowledge (CCSK)**  
 Cloud Security Alliance
 
-**Languages:** Spanish (native) · English (C2, EF SET)
+**Languages:** Spanish (native) · English (C1)
 
 ---
 
